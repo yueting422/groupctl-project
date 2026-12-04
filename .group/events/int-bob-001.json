@@ -1,0 +1,22 @@
+{
+  "protocol_version": "1.0",
+  "event_id": "int-bob-001",
+  "event_type": "integration_result",
+  "group_id": "groupctl-demo",
+  "person_id": "charlie",
+  "created_at": "2026-10-30T01:32:00+08:00",
+  "related_events": ["bob-pub-001", "alice-pub-001"],
+  "change_id": "bob-change-001",
+  "source_branch": "people/bob/feature-b",
+  "target_branch": "main",
+  "status": "success",
+  "conflict_detected": true,
+  "conflict_files": ["src/main.cpp"],
+  "resolution": "Manually combined Alice version and Bob help commands",
+  "tests_run": [
+    "g++ -std=c++17 src/main.cpp -o groupctl.exe",
+    "groupctl.exe version",
+    "groupctl.exe help"
+  ],
+  "summary": "Merged Bob's help feature into main after resolving a conflict with Alice's version feature"
+}

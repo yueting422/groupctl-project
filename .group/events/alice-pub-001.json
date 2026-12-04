@@ -1,0 +1,18 @@
+{
+  "protocol_version": "1.0",
+  "event_id": "alice-pub-001",
+  "event_type": "change_published",
+  "group_id": "groupctl-demo",
+  "person_id": "alice",
+  "created_at": "2026-10-30T01:18:00+08:00",
+  "related_events": [],
+  "change_id": "alice-change-001",
+  "branch": "people/alice/feature-a",
+  "commit": "b60413298dc3164d826dd85dd54178dc1cbc46f0",
+  "summary": "Add groupctl version command",
+  "files_changed": ["src/main.cpp"],
+  "interface_changes": ["Add CLI command: version"],
+  "tests_run": ["groupctl.exe version"],
+  "known_issues": [],
+  "proposed_for_integration": true
+}

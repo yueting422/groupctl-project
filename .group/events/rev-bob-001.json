@@ -1,0 +1,23 @@
+{
+  "protocol_version": "1.0",
+  "event_id": "rev-bob-001",
+  "event_type": "review",
+  "group_id": "groupctl-demo",
+  "person_id": "charlie",
+  "created_at": "2026-10-30T01:35:00+08:00",
+  "related_events": [
+    "bob-pub-001",
+    "int-bob-001"
+  ],
+  "change_id": "bob-change-001",
+  "reviewer": "charlie",
+  "review_status": "approved",
+  "summary": "Reviewed Bob's help feature after integration.",
+  "checks": [
+    "Confirmed status, version, and help commands exist.",
+    "Confirmed help lists all three commands.",
+    "Confirmed version and help passed execution tests."
+  ],
+  "findings": [],
+  "recommendation": "Approve the reviewed functionality."
+}

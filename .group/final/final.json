@@ -1,0 +1,40 @@
+{
+  "protocol_version": "1.0",
+  "group_id": "groupctl-demo",
+  "canonical_branch": "main",
+  "status": "pending_final_confirmation",
+  "candidate_file": ".group/final/candidate.md",
+  "report_file": ".group/final/final_report.md",
+  "related_events": [
+    "alice-pub-001",
+    "bob-pub-001",
+    "int-bob-001",
+    "rev-bob-001",
+    "test-main-001"
+  ],
+  "participants": [
+    "alice",
+    "bob",
+    "charlie"
+  ],
+  "implemented_commands": [
+    "status",
+    "version",
+    "help",
+    "sync"
+  ],
+  "collaboration_demo": {
+    "two_independent_changes": true,
+    "successful_merge": true,
+    "merge_conflict_resolved": true,
+    "review_recorded": true,
+    "basic_tests_passed": true
+  },
+  "known_limitations": [
+    "PUB, INT, REV, TEST and FINAL are not fully automated.",
+    "SYNC only fetches remote Git information.",
+    "Participants and review are simulated.",
+    "Portable AI agent instructions are not yet complete."
+  ],
+  "human_confirmed": false
+}

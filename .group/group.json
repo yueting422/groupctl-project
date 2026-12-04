@@ -1,0 +1,6 @@
+{
+  "protocol_version": "1.0",
+  "group_id": "groupctl-demo",
+  "canonical_branch": "main",
+  "assignment_file": ".group/assignment/assignment.md"
+}
